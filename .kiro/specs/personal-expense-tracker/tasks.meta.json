@@ -1,0 +1,172 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold project structure and static layout": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801500568
+      },
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801508900
+      },
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801585458
+      }
+    ],
+    "2.1 Implement `validateTransaction`, `validateAmountInput`, `validateCategoryName`, and `validateLimit`": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801500866
+      },
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801589031
+      },
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801650822
+      }
+    ],
+    "3.1 Implement `totalBalance`, `categoryTotals`, `newestFirst`": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801501095
+      },
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801654547
+      },
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801790090
+      }
+    ],
+    "3.2 Implement `categoryList`, `isDuplicateCategory`, `normalizeCategoryName`": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801501306
+      },
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801655090
+      },
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801790680
+      }
+    ],
+    "4.1 Implement `serializeState`, `deserializeState`, and the storage adapter": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801501386
+      },
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795802095978
+      },
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795802287034
+      }
+    ],
+    "5.1 Wire the transaction form": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801501551
+      },
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795802290387
+      }
+    ],
+    "5.2 Implement the transaction list renderer and delete control": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801501721
+      }
+    ],
+    "6.1 Implement the balance renderer and limit highlight": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801501818
+      }
+    ],
+    "7.1 Implement the Chart.js pie chart adapter": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801501932
+      }
+    ],
+    "7.2 Implement the category manager UI": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801502052
+      }
+    ],
+    "7.3 Implement the theme toggle": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801502163
+      }
+    ],
+    "8.1 Implement app initialization from persisted state": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801502254
+      }
+    ],
+    "9. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801502355
+      }
+    ],
+    "2. Implement Core layer: validation functions": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801650948
+      }
+    ],
+    "3. Implement Core layer: aggregation and category functions": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795801790878
+      }
+    ],
+    "4. Implement Persistence layer: storage adapter and serialization": [
+      {
+        "executionId": "8d9f91b3-529d-4b8b-a71f-1aa343c4664a",
+        "chatSessionId": "sess_c8ff9866-9118-4013-8b6d-3775dad1c37c",
+        "timestamp": 1795802287164
+      }
+    ]
+  }
+}

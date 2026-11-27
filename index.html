@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Expense Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Non-blocking warning banner container (storage / malformed data errors) -->
+  <div id="warning-banner" class="warning-banner" role="alert" hidden></div>
+
+  <!-- Theme toggle: fixed-position, accessible from every page state (Req 8.1) -->
+  <button id="theme-toggle" type="button" aria-label="Toggle dark/light mode" title="Toggle theme">🌙</button>
+
+  <main class="container">
+    <header class="app-header">
+      <h1>Personal Expense Tracker</h1>
+    </header>
+
+    <!-- Balance Display (Requirement 3) -->
+    <section class="balance-card" aria-label="Total spending">
+      <h2 class="balance-label">Total Spent</h2>
+      <p id="balance" class="balance-value">$0.00</p>
+    </section>
+
+    <!-- Spending Limit (Requirement 7) -->
+    <section class="limit-card" aria-label="Spending limit">
+      <form id="limit-form" novalidate>
+        <label for="limit-input">Spending Limit</label>
+        <input type="number" id="limit-input" name="limit" step="0.01" min="0" placeholder="e.g. 500">
+        <button type="submit" id="limit-save">Set Limit</button>
+        <button type="button" id="limit-clear" hidden>Clear Limit</button>
+        <span id="limit-error" class="error-message" role="alert" hidden></span>
+      </form>
+    </section>
+
+    <div class="grid">
+      <!-- Input Form (Requirement 1) -->
+      <section class="form-card">
+        <h2>Add Expense</h2>
+        <form id="transaction-form" novalidate>
+          <div class="form-field">
+            <label for="item-name">Item Name</label>
+            <input type="text" id="item-name" name="itemName" placeholder="e.g. Lunch" autocomplete="off">
+            <span id="item-name-error" class="error-message" role="alert" hidden></span>
+          </div>
+          <div class="form-field">
+            <label for="amount">Amount</label>
+            <input type="number" id="amount" name="amount" step="0.01" min="0" placeholder="e.g. 12.50">
+            <span id="amount-error" class="error-message" role="alert" hidden></span>
+          </div>
+          <div class="form-field">
+            <label for="category">Category</label>
+            <select id="category" name="category">
+              <option value="" selected disabled>Select a category</option>
+              <option value="Food">Food</option>
+              <option value="Transport">Transport</option>
+              <option value="Fun">Fun</option>
+            </select>
+            <span id="category-error" class="error-message" role="alert" hidden></span>
+          </div>
+          <button type="submit" id="add-transaction">Add Expense</button>
+        </form>
+      </section>
+
+      <!-- Category Manager (Requirement 6) -->
+      <section class="category-card">
+        <h2>Add Category</h2>
+        <form id="category-form" novalidate>
+          <div class="form-field">
+            <label for="new-category">Category Name</label>
+            <input type="text" id="new-category" name="newCategory" placeholder="e.g. Groceries" autocomplete="off">
+            <span id="category-form-error" class="error-message" role="alert" hidden></span>
+          </div>
+          <button type="submit" id="add-category">Add Category</button>
+        </form>
+      </section>
+
+      <!-- Transaction List (Requirement 2) -->
+      <section class="list-card">
+        <h2>Transactions</h2>
+        <ul id="transaction-list" aria-label="Transaction list">
+          <!-- Entries rendered by js/app.js; static empty-state below -->
+        </ul>
+        <p id="list-empty" class="empty-state">No transactions yet.</p>
+      </section>
+
+      <!-- Chart (Requirement 4) -->
+      <section class="chart-card">
+        <h2>Spending by Category</h2>
+        <canvas id="spending-chart" aria-label="Spending distribution pie chart" role="img"></canvas>
+        <div id="chart-placeholder" class="chart-placeholder">Add some expenses to see your spending chart.</div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Chart.js v4 from CDN, with onerror fallback (Requirement 4.5, 9.3) -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"
+    onerror="window.chartJsFailed = true; document.getElementById('chart-placeholder').textContent = 'Chart could not be loaded. Check your connection.';"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
